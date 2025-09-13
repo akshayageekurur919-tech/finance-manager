@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Finance Manager</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Intelligent Personal Finance for Students</h1>
+        <div class="form-section">
+            <form id="expenseForm">
+                <input type="text" id="desc" placeholder="Expense description" required>
+                <input type="number" id="amount" placeholder="Amount" required step="0.01">
+                <input type="date" id="date">
+                <button type="submit">Add Expense</button>
+            </form>
+            <form id="budgetForm">
+                <input type="number" id="budget" placeholder="Monthly Budget" required step="0.01">
+                <button type="submit">Set Budget</button>
+            </form>
+        </div>
+        <div class="dashboard">
+            <h2>Dashboard</h2>
+            <p id="budgetDisplay">Budget: ₹3500</p>
+            <p id="totalDisplay">Total Spent: ₹3000</p>
+            <p id="progressDisplay">Progress:85.71%</p>
+            <ul id="alertList"></ul>
+        </div>
+        <h2>Expenses</h2>
+        <table id="expenseTable">
+            <tr>
+                <th>Date</th><th>Description</th><th>Amount</th><th>Category</th>
+            </tr>
+        </table>
+        <h2>Category Breakdown</h2>
+        <canvas id="catChart" width="400" height="200"></canvas>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script1.js"></script>
+</body>
+</html>
